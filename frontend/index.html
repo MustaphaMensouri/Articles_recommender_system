@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article Recommender</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Research Article Recommender</h1>
+        
+        <div class="section">
+            <h2>Articles</h2>
+            <div id="articles-list"></div>
+        </div>
+        
+        <!-- Article Details Section -->
+        <div class="section" id="article-details-section" style="display: none;">
+            <h2>Article Details</h2>
+            <button onclick="closeArticle()">← Back to List</button>
+            <div id="article-details"></div>
+        </div>
+        
+        <div class="section">
+            <h2>Recommendations</h2>
+            <div id="recommendations"></div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
