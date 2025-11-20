@@ -1,0 +1,4 @@
+1) React Front End.
+2) Test another model for comparaison
+3) Maybe adding RL and Embeddings.
+4) think about metrics.
